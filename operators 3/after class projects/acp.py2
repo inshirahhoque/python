@@ -1,0 +1,35 @@
+# swimming pool entry checker
+
+print("=== swimming pool entry checker ===")
+
+age = int(input("how old are you?" ))
+can_swim = int(input("can your swim 25 metres? (yes / no): ").strip().lower())
+adult_here = int(input("is there an adult with you? (yes / no): ").strip().lower())
+
+print()
+print(" === entry decision ===")
+print("-" * 32)
+
+if age < 5:
+   print("age group   : toddler")
+elif age < 8:
+   print("age group   : child")
+elif age < 13
+   print("age group   : teen")
+else:
+   print("age group   : adult")
+
+if can_swim == "yes" and adult_here == "yes":
+    print("deep pool  : allowed - you can swim and an adult is with you.")
+
+if age < 12 or can_swim == "no":
+   print("shallow end : stay in the shallow end today.")
+
+if not (adult_here == "yes"):
+   print("reminder          : no adult with you - tell the lifeguard.")
+
+if can_swim != "yes" and can_swim != "no":
+   print("input error ; please answer the swimming question with yes or no.")
+
+   
+
