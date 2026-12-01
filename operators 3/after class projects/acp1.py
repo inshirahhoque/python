@@ -10,7 +10,7 @@ if homework time is more than < 60 minutes
 
 if homework time is less than > 60 minutes 
    plan = print("start homework now!")
-         print("that is a short homework session")
+   print("that is a short homework session")
 
 print("is there free time after homework? (yes/no))
 
